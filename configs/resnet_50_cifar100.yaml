@@ -1,0 +1,26 @@
+# General settings
+epochs: 500
+batch_size: 64
+val_batch_size: 64
+print_freq: 100
+seed: 42
+log_base_dir: './.output'
+
+# Model settings
+model: 'resnet_50'
+
+# Dataset settings
+dataset: 'cifar100'
+workers: 4
+resos: [128, 144, 160]
+
+# Optimizer settings
+optimizer: 'SGD'
+weight_decay: 0.00003
+lr: 0.05
+momentum: 0.9
+nesterov: True
+
+# Scheduler settings
+lr_scheduler: 'cosine'
+t_max: null

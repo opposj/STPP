@@ -1,0 +1,29 @@
+# apt-get install rsync
+
+# Python >= 3.8 (recommended)
+# Pytorch >= 1.8 (recommended)
+# torchvision (Pytorch bundled one is recommended)
+# triton (Pytorch bundled one is recommended)
+
+pyrallis
+pyrootutils
+tabulate
+thop
+scipy<=1.13.0
+tqdm
+pillow
+tensorboard
+easydict
+packaging
+UltraDict
+atomics
+einops
+cvxpy
+pytorch-minimize
+xitorch
+matplotlib
+fvcore
+timm
+scikit-learn
+pandas
+numpy==1.26.3

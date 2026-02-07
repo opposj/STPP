@@ -1,0 +1,26 @@
+# General settings
+epochs: 200
+batch_size: 512
+val_batch_size: 512
+print_freq: 100
+seed: 42
+log_base_dir: './.output'
+
+# Model settings
+model: 'resnet_50'
+
+# Dataset settings
+dataset: 'imagenet'
+workers: 16  # 4 GPUs are assumed to be used
+resos: [128, 160, 192, 224]
+
+# Optimizer settings
+optimizer: 'SGD'
+weight_decay: 0.0001
+lr: 0.2
+momentum: 0.9
+nesterov: True
+
+# Scheduler settings
+lr_scheduler: 'cosine'
+t_max: null

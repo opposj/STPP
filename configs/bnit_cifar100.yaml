@@ -1,0 +1,25 @@
+# General settings
+epochs: 200
+batch_size: 128
+val_batch_size: 128
+print_freq: 100
+seed: 42
+log_base_dir: './.output'
+
+# Model settings
+model: 'bnit'
+img_size: 32
+
+# Dataset settings
+dataset: 'cifar100'
+workers: 4
+resos: [24, 28, 32]
+
+# Optimizer settings
+optimizer: adamw
+weight_decay: 0.05
+lr: 0.003
+
+# Scheduler settings
+lr_scheduler: 'warmup_cosine'
+warm_up_cosine_epoch: 10
